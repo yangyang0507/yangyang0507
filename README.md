@@ -24,9 +24,9 @@ Org admin at [MyBatis-Plus](https://github.com/baomidou/mybatis-plus). These day
 ### Currently Working On
 
 <!-- WORKING_ON:START -->
-- **[agi-fans/oh-my-dsh](https://github.com/agi-fans/oh-my-dsh)** · [`v0.29.4`](https://github.com/agi-fans/oh-my-dsh/releases/tag/v0.29.4) — [feat(dsh): upgrade to 0.2.3-alpha.3 and adopt new runtime features](https://github.com/agi-fans/oh-my-dsh/commit/b6799772c710a3ed100296e90b9a9551a1cbdf94) *(2026-11-29)*
+- **[herdr-skill](https://github.com/yangyang0507/herdr-skill)** — [docs: sync skill with hc 0.1.22, herdr-app 0.1.18, and herdr 0.9.5](https://github.com/yangyang0507/herdr-skill/commit/b909bb12f0d5724493ecb708127a5c50389bc1b6) *(2026-12-01)*
+- **[agi-fans/oh-my-dsh](https://github.com/agi-fans/oh-my-dsh)** · [`v0.30.0`](https://github.com/agi-fans/oh-my-dsh/releases/tag/v0.30.0) — [feat(tui): harden terminal integration, markdown, and input UX](https://github.com/agi-fans/oh-my-dsh/commit/189d3a90f27562d1ba714c02b0ad98afd32348f6) *(2026-11-30)*
 - **[agi-fans/dsh-better](https://github.com/agi-fans/dsh-better)** · [`v0.1.3`](https://github.com/agi-fans/dsh-better/releases/tag/v0.1.3) — [fix: align helpers with current DeepSeek Harness](https://github.com/agi-fans/dsh-better/commit/03e3656c4f0a1a30583256e8039c6b36dcae42e1) *(2026-11-19)*
-- **[herdr-skill](https://github.com/yangyang0507/herdr-skill)** — [feat: detect Herdr TUI, Core, and App and drive each one](https://github.com/yangyang0507/herdr-skill/commit/87fef405c34305f0ea50c12cafcfc41158383754) *(2026-10-31)*
 - **[starepo](https://github.com/yangyang0507/starepo)** · [`v2.3.0`](https://github.com/yangyang0507/starepo/releases/tag/v2.3.0) — [fix: mark built CLI entry executable](https://github.com/yangyang0507/starepo/commit/c7aafcf389fac8b151d8c0e02b7d29c934335536) *(2026-10-28)*
-- **[baomidou/mybatis-plus](https://github.com/baomidou/mybatis-plus)** · [`v3.5.18.1`](https://github.com/baomidou/mybatis-plus/releases/tag/v3.5.18.1) — [fix: 修复常量恒等式与 XOR 条件导致的越权及全表校验绕过问题](https://github.com/baomidou/mybatis-plus/commit/06cfb187d657a975dc55830f4d89e13c625f9850) *(2026-10-21)*
+- **[baomidou/mybatis-plus](https://github.com/baomidou/mybatis-plus)** · [`v3.5.19`](https://github.com/baomidou/mybatis-plus/releases/tag/v3.5.19) — [fix: 修复常量恒等式与 XOR 条件导致的越权及全表校验绕过问题](https://github.com/baomidou/mybatis-plus/commit/06cfb187d657a975dc55830f4d89e13c625f9850) *(2026-10-21)*
 <!-- WORKING_ON:END -->
