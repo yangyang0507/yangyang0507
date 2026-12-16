@@ -24,7 +24,7 @@ Org admin at [MyBatis-Plus](https://github.com/baomidou/mybatis-plus). These day
 ### Currently Working On
 
 <!-- WORKING_ON:START -->
-- **[agi-fans/oh-my-dsh](https://github.com/agi-fans/oh-my-dsh)** · [`v0.33.0`](https://github.com/agi-fans/oh-my-dsh/releases/tag/v0.33.0) — [feat(tui): add connector accounts, Forge PR/MR, and Timeline](https://github.com/agi-fans/oh-my-dsh/commit/fc9ff519c5e01f750d8b7878b2f5787960b52768) *(2026-12-15)*
+- **[agi-fans/oh-my-dsh](https://github.com/agi-fans/oh-my-dsh)** · [`v0.33.0`](https://github.com/agi-fans/oh-my-dsh/releases/tag/v0.33.0) — [feat(tui): unify settings hierarchy across panels](https://github.com/agi-fans/oh-my-dsh/commit/2d219b28c5a7ba479c13207f62b07e1959a8783f) *(2026-12-16)*
 - **[starepo](https://github.com/yangyang0507/starepo)** · [`v2.4.0`](https://github.com/yangyang0507/starepo/releases/tag/v2.4.0) — [fix: mark built CLI entry executable](https://github.com/yangyang0507/starepo/commit/c7aafcf389fac8b151d8c0e02b7d29c934335536) *(2026-12-01)*
 - **[herdr-skill](https://github.com/yangyang0507/herdr-skill)** — [docs: sync skill with hc 0.1.22, herdr-app 0.1.18, and herdr 0.9.5](https://github.com/yangyang0507/herdr-skill/commit/b909bb12f0d5724493ecb708127a5c50389bc1b6) *(2026-12-01)*
 - **[agi-fans/dsh-better](https://github.com/agi-fans/dsh-better)** · [`v0.1.3`](https://github.com/agi-fans/dsh-better/releases/tag/v0.1.3) — [fix: align helpers with current DeepSeek Harness](https://github.com/agi-fans/dsh-better/commit/03e3656c4f0a1a30583256e8039c6b36dcae42e1) *(2026-11-19)*
